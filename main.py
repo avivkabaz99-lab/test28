@@ -3,6 +3,7 @@ import numpy as np
 
 import plotly.express as px
 import plotly.graph_objects as go
+print("wait Aviv")
 
 import dash
 from dash import dcc, html, Input, Output
